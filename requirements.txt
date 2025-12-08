@@ -1,2 +1,7 @@
 rich
 cryptography
+pyyaml
+colorama
+pytest
+black
+mypy
